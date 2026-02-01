@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Famous_Football_Players">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/Famous_Football_Players.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

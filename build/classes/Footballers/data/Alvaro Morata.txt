@@ -1,0 +1,7 @@
+Name: Alvaro Morata
+Team: AC Milan
+Birth Date: 23 October 1992
+Salary: 8000000.0
+Country: Spain
+Games Played: 84
+Goals: 39

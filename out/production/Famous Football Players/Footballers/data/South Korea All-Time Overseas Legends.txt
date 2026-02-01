@@ -1,0 +1,10 @@
+Ahn Jung hwan,Perugia,27 January 1976,4000000.0,South Korea,71,17,https://en.wikipedia.org/wiki/Ahn_Jung-hwan
+Cha Bum kun,Bayer Leverkusen,22 May 1953,5000000.0,South Korea,136,58,https://en.wikipedia.org/wiki/Cha_Bum-kun
+Hee chan Hwang,Wolverhampton,26 January 1996,4600000.0,South Korea,75,16,https://en.wikipedia.org/wiki/Hwang_Hee-chan
+Huh Jung moo,PSV Eindhoven,13 January 1955,3000000.0,South Korea,104,30,https://en.wikipedia.org/wiki/Huh_Jung-moo
+Hwang Sun hong,Cerezo Osaka,14 July 1968,3200000.0,South Korea,103,50,https://en.wikipedia.org/wiki/Hwang_Sun-hong
+Hwang Ui jo,Alanyaspor,28 August 1992,1800000.0,South Korea,62,19,https://en.wikipedia.org/wiki/Hwang_Ui-jo
+Park Chu young,Arsenal,10 July 1985,2500000.0,South Korea,68,24,https://en.wikipedia.org/wiki/Park_Chu-young
+Park Ji sung,Manchester United,25 February 1981,8000000.0,South Korea,100,13,https://en.wikipedia.org/wiki/Park_Ji-sung
+Seol Ki hyeon,Anderlecht,8 January 1979,3800000.0,South Korea,82,19,https://en.wikipedia.org/wiki/Seol_Ki-hyeon
+Son Heung min,Los Angeles FC,8 July 1992,12000000,South Korea,141,54,https://en.wikipedia.org/wiki/Son_Heung-min

@@ -1,0 +1,10 @@
+Alvaro Morata,AC Milan,23 October 1992,8000000.0,Spain,84,39,https://en.wikipedia.org/wiki/%C3%81lvaro_Morata
+Cristiano Ronaldo,Al Nassr,5 February 1985,2.0E8,Portugal,226,143,https://en.wikipedia.org/wiki/Cristiano_Ronaldo
+Erling Haaland,Manchester City,21 July 2000,2.45E7,Norway,48,55,https://en.wikipedia.org/wiki/Erling_Haaland
+Harry Kane,Bayern Munich,28 July 1993,2.5E7,England,115,82,https://en.wikipedia.org/wiki/Harry_Kane
+Kylian Mbappé,Real Madrid,20 December 1998,3.12E7,France,90,58,https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9
+Lionel Messi,Inter Miami,24 June 1987,5.4E7,Argentina,196,143,https://en.wikipedia.org/wiki/Lionel_Messi
+Mohamed Salah,Liverpool,15 June 1992,1.82E7,Egypt,102,51,https://en.wikipedia.org/wiki/Mohamed_Salah
+Neymar,Al Hilal,5 February 1992,8.0E7,Brazil,128,79,https://en.wikipedia.org/wiki/Neymar
+Robert Lewandowski,Barcelona,21 August 1988,2.08E7,Poland,170,91,https://en.wikipedia.org/wiki/Robert_Lewandowski
+Son Heung min,Los Angeles FC,8 July 1992,1.2E7,South Korea,141,54,https://en.wikipedia.org/wiki/Son_Heung-min
